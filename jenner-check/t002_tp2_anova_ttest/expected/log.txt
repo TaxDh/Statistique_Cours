@@ -1,0 +1,211 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          dm log 'clear';
+4          dm output 'clear';
+5
+6          /*TP numero 2
+7          numero 3*/
+8          Data A;
+9          	Input Regime Poids @@;
+10         	Datalines;
+16         ;
+17         run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.A has 29 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18
+19         /*On realise l'anova*/
+20         Proc ANOVA;
+21         	Class Regime;
+22         	Model Poids=Regime;
+23         run;
+24
+25         /*
+26         H_0 : Toute les moyennes des traitementws sont egales mu1 = mu2 = mu3 = mu4
+27         H_1 : Il existe au moins un regime qui donne un poids different
+28         P_value < 5%, on rejette H_0
+29         */
+30
+31         /*Exercice 4*/
+32
+33         Data B;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+34         	Do I=1 to 2;
+35         		Traitement = I;
+36         		Do J=1 to 10;
+37         			Reponse = (10+I)+RanNor(1)*0.5;
+38         			Output;
+39         		End;
+40         	End;
+41         run;
+
+NOTE: The data set WORK.B has 20 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+42
+43         /*a)*/
+44
+45         Proc ANOVA;
+46         	Class Traitement;
+47         	Model reponse = Traitement;
+48         run;
+49
+50         /*b)*/
+51
+52         Proc TTest;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+53         	Class Traitement;
+54         	Var reponse;
+55         run;
+NOTE: PROCEDURE TTEST used (Total process time):
+      real time           0.11 seconds
+      cpu time            0.11 seconds
+      
+
+56
+57         /*c)*/
+58
+59         /*
+60         Les p-valeurs sont les meme et (pooled/valeur du test t )^2 = F, on rejette H0
+61         */
+62
+63         /*Exercice 5*/
+64
+65         Data C;
+66         	Do I = 1 to 4;
+67         		Traitement = I;
+68         		Do j=1 To 10;
+69         			Reponse = (9+I) + RanNor(1);
+70         			output;
+71         		End;
+72         	End;
+73         run;
+
+NOTE: The data set WORK.C has 40 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+74
+75         /*a*/
+76         Proc ANOVA;
+77         	Class Traitement;
+78         	Model Reponse=Traitement;
+79         run;
+80
+81         /*b*/
+82
+83         Data D;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+84         	Do I = 1 to 4;
+85         		Traitement = I;
+86         		Do j=1 To 10;
+87         			Reponse = (9+I) + RanNor(1)*I*2;
+88         			output;
+89         		End;
+90         	End;
+91         run;
+
+NOTE: The data set WORK.D has 40 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+92
+93         Proc ANOVA;
+94         	Class Traitement;
+95         	Model Reponse=Traitement;
+96         run;
+97
+98         /*c*/
+99
+100        Data E;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+101        	Do I = 1 to 4;
+102        		Traitement = I;
+103        		Do j=1 To 10;
+104        			Reponse = (9+I) + RanNor(1)*4;
+105        			output;
+106        		End;
+107        	End;
+108        run;
+
+NOTE: The data set WORK.E has 40 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+109
+110        Proc ANOVA;
+111        	Class Traitement;
+112        	Model Reponse=Traitement;
+113        run;
+114        /*a partir de fois 4, Pr > F = 0.0565, donc plus grand que 5%, elle n'est plus robuste, elle n'est plus significative*/
+115
+116
+117        /*Lorsque l'erreur aleatoire (sigma^2) devient plus importante que l'effet du traitement, il devient impossible de la differencier.
+118        Le test de difference des moyenne n'est alors plus significatif*/
+119
+120        /*d*/
+121
+122        Data F;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+123        	Do I = 1 to 4;
+124        		Traitement = I;
+125        		Do j=1 To 5; /*On diminue le 10*/
+126        			Reponse = (9+I) + RanNor(1);
+127        			output;
+128        		End;
+129        	End;
+130        run;
+
+NOTE: The data set WORK.F has 20 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+131
+132        Proc ANOVA;
+133        	Class Traitement;
+134        	Model Reponse=Traitement;
+135        run;
+136        /*En diminuant le nombre de rats de 10 a 5, on augmente la valeur de p*/
+137
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

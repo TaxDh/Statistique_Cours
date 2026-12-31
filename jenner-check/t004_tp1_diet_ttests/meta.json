@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_tp1_diet_ttests",
+  "source_file": "Anova/TP1/TP1-ANOVA.sas",
+  "source_blob_sha": "7ca321fa12b4148da627449b959f8691968091ef",
+  "source_commit": "9f4ecebd9e94b88f619a04de90ac076972fd6e44",
+  "notes": "TP1 randomization exercises and pairwise t-tests on diet data, unmodified."
+}

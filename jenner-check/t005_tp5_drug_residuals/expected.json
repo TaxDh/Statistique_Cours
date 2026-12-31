@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-31T10:14:17.740822Z",
+  "_captured_run_id": "r_e85441fa237347b0aa79502b87906bc1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.EX05_1 has 40 observations and 2 variables.",
+    "NOTE: PROCEDURE BOXPLOT used (Total process time):",
+    "NOTE: PROCEDURE ANOVA used (Total process time):",
+    "NOTE: PROCEDURE MEANS used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-31T10:14:17.696110Z",
+  "_captured_run_id": "r_88de64a77f1f4858b961d2b18263a17e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.A has 100 observations and 2 variables.",
+    "NOTE: PROCEDURE ANOVA used (Total process time):",
+    "NOTE: PROCEDURE GLM used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

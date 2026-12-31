@@ -1,0 +1,174 @@
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     1
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Regime           4  1 2 3 4 
+
+                                         Number of Observations Read        29
+                                         Number of Observations Used        29
+
+                                               Dependent Variable: Poids
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Regime                   3          0.5782          0.1927       4.66     0.0102
+                    Error                   25          1.0344          0.0414
+                    Corrected Total         28          1.6126
+
+                                    R-Square: 0.3586  Root MSE: 0.2034  Mean: 3.7183
+
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     2
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information    
+
+                                             Class         Levels  Values  
+                                             ----------  --------  --------
+                                             Traitement         2  1 2     
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+                                              Dependent Variable: Reponse
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Traitement               1          2.4357          2.4357      12.64     0.0023
+                    Error                   18          3.4674          0.1926
+                    Corrected Total         19          5.9032
+
+                                   R-Square: 0.4126  Root MSE: 0.4389  Mean: 11.4748
+
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     3
+
+                                                  The TTEST Procedure
+                                                   Variable:  Reponse
+
+                 Traitement  Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 1                                10   11.1258    0.5267    0.1666   10.4583   12.1191
+                 2                                10   11.8238    0.3284    0.1039   11.3251   12.3425
+                 Diff (1-2)  Pooled                    -0.6980    0.4389    0.1963                    
+                 Diff (1-2)  Satterthwaite             -0.6980              0.1963                    
+
+                 Traitement  Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 1                           11.1258   10.7491   11.5026    0.5267    0.3623    0.9615
+                 2                           11.8238   11.5889   12.0588    0.3284    0.2259    0.5996
+                 Diff (1-2)  Pooled          -0.6980   -1.1103   -0.2856    0.4389    0.3316    0.6491
+                 Diff (1-2)  Satterthwaite   -0.6980   -1.1161   -0.2798                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            18     -3.56    0.0023
+                                 Satterthwaite  Unequal      15.081     -3.56    0.0029
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         9         9      2.57    0.1757
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     4
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information    
+
+                                             Class         Levels  Values  
+                                             ----------  --------  --------
+                                             Traitement         4  1 2 3 4 
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                              Dependent Variable: Reponse
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Traitement               3         53.5287         17.8429      22.09     <.0001
+                    Error                   36         29.0757          0.8077
+                    Corrected Total         39         82.6044
+
+                                   R-Square: 0.6480  Root MSE: 0.8987  Mean: 11.5817
+
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     5
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information    
+
+                                             Class         Levels  Values  
+                                             ----------  --------  --------
+                                             Traitement         4  1 2 3 4 
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                              Dependent Variable: Reponse
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Traitement               3        158.1443         52.7148       2.32     0.0921
+                    Error                   36        819.2323         22.7565
+                    Corrected Total         39        977.3766
+
+                                   R-Square: 0.1618  Root MSE: 4.7704  Mean: 11.9078
+
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     6
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information    
+
+                                             Class         Levels  Values  
+                                             ----------  --------  --------
+                                             Traitement         4  1 2 3 4 
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                              Dependent Variable: Reponse
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Traitement               3        106.8106         35.6035       2.76     0.0565
+                    Error                   36        465.2107         12.9225
+                    Corrected Total         39        572.0214
+
+                                   R-Square: 0.1867  Root MSE: 3.5948  Mean: 11.8268
+
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     7
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information    
+
+                                             Class         Levels  Values  
+                                             ----------  --------  --------
+                                             Traitement         4  1 2 3 4 
+
+                                         Number of Observations Read        20
+                                         Number of Observations Used        20
+
+                                              Dependent Variable: Reponse
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Traitement               3         12.5180          4.1727       5.46     0.0089
+                    Error                   16         12.2376          0.7649
+                    Corrected Total         19         24.7557
+
+                                   R-Square: 0.5057  Root MSE: 0.8746  Mean: 11.4497
+
+

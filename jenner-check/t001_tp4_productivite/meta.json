@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_tp4_productivite",
+  "source_file": "Anova/TP4/TP4.sas",
+  "source_blob_sha": "30bf3dcf3b72827064dd402256c7154afebf78a1",
+  "source_commit": "9f4ecebd9e94b88f619a04de90ac076972fd6e44",
+  "notes": "TP4 exercise 2 only (R&D spending vs productivity improvement): PROC ANOVA, GLM Tukey CLDIFF; the script is unmodified up to the Exercise 3 header, which needs the Demo4 sas7bdat file."
+}

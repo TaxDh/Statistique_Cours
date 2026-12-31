@@ -1,0 +1,70 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /*TP #3*/
+4          /*Question 4*/
+5          /*On va utiliser les donnees de demo3_ex4.sas*/
+6
+7          /*Je l'ai copie du fichier SAS*/
+8          Data A;
+9          Input treat $  lifespan @@ ;
+10         Datalines ;
+111        ;
+112        Run;
+
+NOTE: Jenner went to a new line when the INPUT statement reached past the end of a line.
+NOTE: The data set WORK.A has 100 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+113
+114        /*exercice b*/
+115
+116        /*
+117        la demo a fait : (ce sont les contrates qu'elle a choisit), je crois qu'ils sont deja fait dans le data
+118        1	0 vs reste
+119        2	dispo vs non dispo
+120        3	1 vs 8
+121        4 	1 dispo vs 1 non dispo (dispo = virgin je crois)
+122        5 	1 preg vs 8 preg
+123        */
+124
+125        /*
+126        Ordre:
+127        -male tout seul
+128        -mal avec 1 mouche enceinte
+129        -male avec 1 mouche pas enceinte
+130        -male avec 8 mouches enceintes
+131        -male avec 8 mouches pas enceintes
+132        */
+133
+134        /*exercice a*/
+135        Proc Anova;
+136        	Class treat;
+137        	Model lifespan=treat;
+138        run;
+139        /*vu que (Pr >f) < 0.05, ca veut dire qu'on peut rejeter l'hypothese nulle et qu'il y a au moins un contraste qui a une longevite (moyenne) differente */
+140
+141        /*exercice b*/
+142        Proc Glm;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+143        	Class treat;
+144        	Model lifespan=treat;
+145        	Estimate '0 vs reste' treat 4 -1 -1 -1 -1;
+146        	Estimate 'dispo vs non dispo' treat 0 -1 1 -1 1;/*0 car on se fout des male pas de femelle*/
+147        	Estimate '1 vs 8' treat 0 1 1 -1 -1;
+148        	Estimate '1 dispo vs 1 non dispo' treat 0  1 -1 0 0;
+149        	Estimate '1 enceinte vs 8 enceintes' treat 0 1 0 -1 0;
+150        run;
+151
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

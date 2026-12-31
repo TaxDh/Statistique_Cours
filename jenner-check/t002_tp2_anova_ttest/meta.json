@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_tp2_anova_ttest",
+  "source_file": "Anova/TP2/TP2 numero 3 & 4.sas",
+  "source_blob_sha": "bcd2f2edbabf5e421106e5e8da136f907b086a0e",
+  "source_commit": "9f4ecebd9e94b88f619a04de90ac076972fd6e44",
+  "notes": "TP2 numbers 3-5 unmodified: one-way ANOVA, ANOVA vs t-test, ANOVA robustness simulations."
+}

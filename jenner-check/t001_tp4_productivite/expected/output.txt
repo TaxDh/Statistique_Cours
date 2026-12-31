@@ -1,0 +1,124 @@
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     1
+
+                                                                    Depense
+                                             Obs    Amelioration      RD
+
+                                               1         7.6        faible
+                                               2         8.2        faible
+                                               3         6.8        faible
+                                               4         5.8        faible
+                                               5         6.9        faible
+                                               6         6.6        faible
+                                               7         6.3        faible
+                                               8         7.7        faible
+                                               9         6.0        faible
+                                              10         6.7        modere
+                                              11         8.1        modere
+                                              12         9.4        modere
+                                              13         8.6        modere
+                                              14         7.8        modere
+                                              15         7.7        modere
+                                              16         8.9        modere
+                                              17         7.9        modere
+                                              18         8.3        modere
+                                              19         8.7        modere
+                                              20         7.1        modere
+                                              21         8.4        modere
+                                              22         8.5        eleve
+                                              23         9.7        eleve
+                                              24        10.1        eleve
+                                              25         7.8        eleve
+                                              26         9.6        eleve
+                                              27         9.5        eleve
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     2
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information         
+
+                                        Class        Levels  Values             
+                                        ---------  --------  -------------------
+                                        DepenseRD         3  eleve faible modere
+
+                                         Number of Observations Read        27
+                                         Number of Observations Used        27
+
+                                            Dependent Variable: Amelioration
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    DepenseRD                2         20.1252         10.0626      15.72     <.0001
+                    Error                   24         15.3622          0.6401
+                    Corrected Total         26         35.4874
+
+                                    R-Square: 0.5671  Root MSE: 0.8001  Mean: 7.9519
+
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     3
+
+                                                   The GLM Procedure
+                                                Class Level Information         
+
+                                        Class        Levels  Values             
+                                        ---------  --------  -------------------
+                                        DepenseRD         3  eleve faible modere
+
+                                         Number of Observations Read        27
+                                         Number of Observations Used        27
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     4
+
+                                                   The GLM Procedure
+                                           Dependent Variable: Amelioration                    
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   2  20.12518519  10.06259259     15.72    <.0001
+                        Error                  24  15.36222222   0.64009259                    
+                        Corrected Total        26  35.48740741                                 
+
+                                    R-Square  Coeff Var  Root MSE  Amelioration Mean
+                                    --------  ---------  --------  -----------------
+                                    0.567108   10.06128  0.800058           7.951852
+
+                           Source           DF    Type I SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           DepenseRD         2  20.12518519  10.06259259     15.72    <.0001
+
+                           Source           DF  Type III SS  Mean Square   F Value    Pr > F
+                           ---------  --------  -----------  -----------  --------  --------
+                           DepenseRD         2  20.12518519  10.06259259     15.72    <.0001
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     5
+
+                                                   The GLM Procedure
+
+                            Level of                          ---------Amelioration--------
+                            DepenseRD                   N             Mean          Std Dev
+                            ------------     ------------     ------------     ------------
+                            eleve                       6       9.20000000       0.86717934
+                            faible                      9       6.87777778       0.81359968
+                            modere                     12       8.13333333       0.75718778
+
+                                 Tukey's Studentized Range (HSD) Test for Amelioration
+
+                                             
+                                 -----------------------------------  --------
+                                 Alpha                                    0.10
+                                 Error Degrees of Freedom                   24
+                                 Error Mean Square                    0.640093
+                                 Critical Value of Studentized Range   3.04712
+
+                            Comparisons significant at the 0.10 level are indicated by ***.                    
+
+         DepenseRD Comparison  Difference Between Means  Simultaneous 90% Confidence Limits                    
+         --------------------  ------------------------  ----------------------------------  --------  --------
+         eleve - modere                          1.0667                              0.2048    1.9286  ***     
+         eleve - faible                          2.3222                              1.4137    3.2308  ***     
+         modere - eleve                         -1.0667                             -1.9286   -0.2048  ***     
+         modere - faible                         1.2556                              0.4954    2.0157  ***     
+         faible - eleve                         -2.3222                             -3.2308   -1.4137  ***     
+         faible - modere                        -1.2556                             -2.0157   -0.4954  ***     
+
