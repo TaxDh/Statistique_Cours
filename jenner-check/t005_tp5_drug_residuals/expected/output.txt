@@ -1,0 +1,198 @@
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     1
+
+                                                 The BOXPLOT Procedure
+
+Skeletal Plots for Dosage
+
+Drug                  N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+1                    10         6.70        12.20        13.50        16.40        18.20        13.86         3.65
+2                    10         5.50         6.70         9.60        12.20        16.40         9.73         3.40
+3                    10         5.00         5.50         7.80         9.00        12.20         7.70         2.30
+4                    10         5.00         5.50         7.05         7.40        12.20         7.41         2.39
+------------------------------------------------------------------------------------------------------------
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     2
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Drug             4  1 2 3 4 
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                               Dependent Variable: Dosage
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Drug                     3        265.4810         88.4937       9.87     <.0001
+                    Error                   36        322.9340          8.9704
+                    Corrected Total         39        588.4150
+
+                                    R-Square: 0.4512  Root MSE: 2.9951  Mean: 9.6750
+
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     3
+
+                                                  The MEANS Procedure
+
+                                               Analysis Variable : Dosage
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           40          9.6750          3.8843          5.0000         18.2000
+                           ------------------------------------------------------------------
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     4
+
+                                                   The GLM Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Drug             4  1 2 3 4 
+
+                                         Number of Observations Read        40
+                                         Number of Observations Used        40
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     5
+
+                                                   The GLM Procedure
+                                              Dependent Variable: Dosage                       
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3  265.4810000   88.4936667      9.87    <.0001
+                        Error                  36  322.9340000    8.9703889                    
+                        Corrected Total        39  588.4150000                                 
+
+                                       R-Square  Coeff Var  Root MSE  Dosage Mean
+                                       --------  ---------  --------  -----------
+                                       0.451180   30.95670  2.995061     9.675000
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Drug             3  265.4810000   88.4936667      9.87    <.0001
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Drug             3  265.4810000   88.4936667      9.87    <.0001
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     6
+
+                                                 The BOXPLOT Procedure
+
+Skeletal Plots for Dosage
+
+Drug                  N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+1                    10         6.70        12.20        13.50        16.40        18.20        13.86         3.65
+2                    10         5.50         6.70         9.60        12.20        16.40         9.73         3.40
+3                    10         5.00         5.50         7.80         9.00        12.20         7.70         2.30
+4                    10         5.00         5.50         7.05         7.40        12.20         7.41         2.39
+------------------------------------------------------------------------------------------------------------
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     7
+
+                                                 The BOXPLOT Procedure
+
+Skeletal Plots for Residus
+
+Drug                  N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+1                    10        -7.16        -1.66        -0.36         2.54         4.34         0.00         3.65
+2                    10        -4.23        -3.03        -0.13         2.47         6.67        -0.00         3.40
+3                    10        -2.70        -2.20         0.10         1.30         4.50        -0.00         2.30
+4                    10        -2.41        -1.91        -0.36        -0.01         4.79        -0.00         2.39
+------------------------------------------------------------------------------------------------------------
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     8
+
+                                                 The BOXPLOT Procedure
+
+Skeletal Plots for Sresidus
+
+Drug                  N          Min           Q1       Median           Q3          Max         Mean      Std Dev
+------------------------------------------------------------------------------------------------------------
+1                    10        -2.52        -0.58        -0.13         0.89         1.53         0.00         1.28
+2                    10        -1.49        -1.07        -0.05         0.87         2.35        -0.00         1.20
+3                    10        -0.95        -0.77         0.04         0.46         1.58        -0.00         0.81
+4                    10        -0.85        -0.67        -0.13        -0.00         1.69        -0.00         0.84
+------------------------------------------------------------------------------------------------------------
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     9
+
+                                                The UNIVARIATE Procedure
+                                                   Variable:  Residus
+
+                                                        Moments
+
+                            N                          40    Sum Weights                 40
+                            Mean               3.9968E-16    Sum Observations    1.5987E-14
+                            Std Deviation      2.87756129    Variance            8.28035897
+                            Skewness           0.15325894    Kurtosis            0.04350624
+                            Uncorrected SS        322.934    Corrected SS           322.934
+                            Coeff Variation    7.19966E17    Std Error Mean      0.45498239
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean      0.00000     Std Deviation            2.87756
+                                 Median   -0.33000     Variance                 8.28036
+                                 Mode     -0.36000     Range                   13.83000
+                                                       Interquartile Range      4.44000
+
+                         Note: The mode displayed is the smallest of 2 modes with a count of 3.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  8.78E-16    Pr > |t|    1.0000
+                                    Sign           M        -4    Pr >= |M|   0.2682
+                                    Signed Rank    S       -12    Pr >= |S|   0.8742
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    -----p Value------
+
+                              Shapiro-Wilk          W      0.97947    Pr < W       0.6699
+                              Kolmogorov-Smirnov    D     0.101386    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.063349    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.387666    Pr > A-Sq   >0.2500
+
+
+                                                Quantiles (Definition 5)
+ 
+                                                 Level         Quantile
+
+                                                 100% Max         6.670
+                                                 99%              6.670
+                                                 95%              4.645
+                                                 90%              4.340
+                                                 75% Q3           2.385
+                                                 50% Median      -0.330
+                                                 25% Q1          -2.055
+                                                 10%             -3.030
+                                                 5%              -4.045
+                                                 1%              -7.160
+                                                 0% Min          -7.160
+
+
+                                                  Extreme Observations
+ 
+                                          ----Lowest----        ----Highest---
+ 
+                                          Value      Obs        Value      Obs
+
+                                          -7.16        6         4.34        1
+                                          -4.23       11         4.34        8
+                                          -3.86        3         4.50       29
+                                          -3.03       19         4.79       33
+                                          -3.03       14         6.67       15
+

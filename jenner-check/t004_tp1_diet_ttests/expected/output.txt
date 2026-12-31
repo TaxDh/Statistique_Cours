@@ -1,0 +1,205 @@
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     1
+
+                                              Obs    Enfant    Traitement
+
+                                                1     E1           A
+                                                2     E10          A
+                                                3     E11          B
+                                                4     E12          B
+                                                5     E13          B
+                                                6     E14          B
+                                                7     E15          B
+                                                8     E16          B
+                                                9     E17          B
+                                               10     E18          B
+                                               11     E19          B
+                                               12     E2           A
+                                               13     E20          B
+                                               14     E3           A
+                                               15     E4           A
+                                               16     E5           A
+                                               17     E6           A
+                                               18     E7           A
+                                               19     E8           A
+                                               20     E9           A
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     2
+
+                                                  The TTEST Procedure
+                                                    Variable:  poids
+
+                 Regime      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 1                                 7    3.7457    0.2840    0.1073    3.3600    4.1900
+                 2                                 8    3.5800    0.1821    0.0644    3.3500    3.8700
+                 Diff (1-2)  Pooled                     0.1657    0.2347    0.1215                    
+                 Diff (1-2)  Satterthwaite              0.1657              0.1252                    
+
+                 Regime      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 1                            3.7457    3.4830    4.0084    0.2840    0.1830    0.6254
+                 2                            3.5800    3.4277    3.7323    0.1821    0.1204    0.3707
+                 Diff (1-2)  Pooled           0.1657   -0.0967    0.4281    0.2347    0.1702    0.3781
+                 Diff (1-2)  Satterthwaite    0.1657   -0.1133    0.4447                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            13      1.36    0.1957
+                                 Satterthwaite  Unequal      9.9866      1.32    0.2151
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         6         7      2.43    0.2702
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     3
+
+                                                  The TTEST Procedure
+                                                    Variable:  poids
+
+                 Regime      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 1                                 7    3.7457    0.2840    0.1073    3.3600    4.1900
+                 3                                 6    3.6000    0.0947    0.0386    3.5100    3.7600
+                 Diff (1-2)  Pooled                     0.1457    0.2192    0.1220                    
+                 Diff (1-2)  Satterthwaite              0.1457              0.1141                    
+
+                 Regime      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 1                            3.7457    3.4830    4.0084    0.2840    0.1830    0.6254
+                 3                            3.6000    3.5007    3.6993    0.0947    0.0591    0.2322
+                 Diff (1-2)  Pooled           0.1457   -0.1228    0.4142    0.2192    0.1553    0.3723
+                 Diff (1-2)  Satterthwaite    0.1457   -0.1204    0.4119                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            11      1.19    0.2574
+                                 Satterthwaite  Unequal      7.5047      1.28    0.2396
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         6         5      9.00    0.0291
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     4
+
+                                                  The TTEST Procedure
+                                                    Variable:  poids
+
+                 Regime      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 1                                 7    3.7457    0.2840    0.1073    3.3600    4.1900
+                 4                                 8    3.9225    0.1971    0.0697    3.7100    4.3100
+                 Diff (1-2)  Pooled                    -0.1768    0.2411    0.1248                    
+                 Diff (1-2)  Satterthwaite             -0.1768              0.1280                    
+
+                 Regime      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 1                            3.7457    3.4830    4.0084    0.2840    0.1830    0.6254
+                 4                            3.9225    3.7577    4.0873    0.1971    0.1303    0.4012
+                 Diff (1-2)  Pooled          -0.1768   -0.4464    0.0928    0.2411    0.1748    0.3885
+                 Diff (1-2)  Satterthwaite   -0.1768   -0.4600    0.1065                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            13     -1.42    0.1801
+                                 Satterthwaite  Unequal      10.521     -1.38    0.1958
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         6         7      2.08    0.3613
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     5
+
+                                                  The TTEST Procedure
+                                                    Variable:  poids
+
+                 Regime      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 2                                 8    3.5800    0.1821    0.0644    3.3500    3.8700
+                 3                                 6    3.6000    0.0947    0.0386    3.5100    3.7600
+                 Diff (1-2)  Pooled                    -0.0200    0.1519    0.0821                    
+                 Diff (1-2)  Satterthwaite             -0.0200              0.0751                    
+
+                 Regime      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 2                            3.5800    3.4277    3.7323    0.1821    0.1204    0.3707
+                 3                            3.6000    3.5007    3.6993    0.0947    0.0591    0.2322
+                 Diff (1-2)  Pooled          -0.0200   -0.1988    0.1588    0.1519    0.1089    0.2508
+                 Diff (1-2)  Satterthwaite   -0.0200   -0.1854    0.1454                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            12     -0.24    0.8115
+                                 Satterthwaite  Unequal       10.96     -0.27    0.7949
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         7         5      3.70    0.1687
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     6
+
+                                                  The TTEST Procedure
+                                                    Variable:  poids
+
+                 Regime      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 2                                 8    3.5800    0.1821    0.0644    3.3500    3.8700
+                 4                                 8    3.9225    0.1971    0.0697    3.7100    4.3100
+                 Diff (1-2)  Pooled                    -0.3425    0.1898    0.0949                    
+                 Diff (1-2)  Satterthwaite             -0.3425              0.0949                    
+
+                 Regime      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 2                            3.5800    3.4277    3.7323    0.1821    0.1204    0.3707
+                 4                            3.9225    3.7577    4.0873    0.1971    0.1303    0.4012
+                 Diff (1-2)  Pooled          -0.3425   -0.5460   -0.1390    0.1898    0.1389    0.2993
+                 Diff (1-2)  Satterthwaite   -0.3425   -0.5461   -0.1389                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            14     -3.61    0.0028
+                                 Satterthwaite  Unequal      13.914     -3.61    0.0029
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         7         7      1.17    0.8402
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     7
+
+                                                  The TTEST Procedure
+                                                    Variable:  poids
+
+                 Regime      Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 3                                 6    3.6000    0.0947    0.0386    3.5100    3.7600
+                 4                                 8    3.9225    0.1971    0.0697    3.7100    4.3100
+                 Diff (1-2)  Pooled                    -0.3225    0.1625    0.0877                    
+                 Diff (1-2)  Satterthwaite             -0.3225              0.0797                    
+
+                 Regime      Method             Mean     95% CL Mean       Std Dev    95% CL Std Dev  
+                 ----------  -------------  --------  --------  --------  --------  --------  --------
+                 3                            3.6000    3.5007    3.6993    0.0947    0.0591    0.2322
+                 4                            3.9225    3.7577    4.0873    0.1971    0.1303    0.4012
+                 Diff (1-2)  Pooled          -0.3225   -0.5137   -0.1313    0.1625    0.1165    0.2682
+                 Diff (1-2)  Satterthwaite   -0.3225   -0.4988   -0.1462                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            12     -3.68    0.0032
+                                 Satterthwaite  Unequal      10.568     -4.05    0.0021
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F         7         5      4.34    0.1255
+

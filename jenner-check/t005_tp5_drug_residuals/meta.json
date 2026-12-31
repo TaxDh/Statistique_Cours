@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_tp5_drug_residuals",
+  "source_file": "Anova/TP5/TP5#1.sas",
+  "source_blob_sha": "6e4142e237539451486bec79a57f1afe3a81d94a",
+  "source_commit": "9f4ecebd9e94b88f619a04de90ac076972fd6e44",
+  "notes": "TP5 #1: Boxplot, ANOVA, Means, then the GLM residual diagnostics block (lines 1-37 and 48-67 of the original; the later Transreg tail and the Reg fragment are omitted)."
+}

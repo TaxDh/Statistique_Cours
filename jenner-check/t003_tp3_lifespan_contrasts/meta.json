@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_tp3_lifespan_contrasts",
+  "source_file": "Anova/TP3/TP3.sas",
+  "source_blob_sha": "df0cbacd3a87a8fa0010a270ec0ec2ee4a5ad04a",
+  "source_commit": "9f4ecebd9e94b88f619a04de90ac076972fd6e44",
+  "notes": "TP3 fly lifespan ANOVA + GLM ESTIMATE contrasts; datalines reduced from 25 to 20 rows per treatment so the 5 groups fit the 100-row cap; statements unchanged."
+}

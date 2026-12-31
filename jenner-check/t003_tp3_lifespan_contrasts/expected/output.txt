@@ -1,0 +1,69 @@
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     1
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information             
+
+                                   Class       Levels  Values                       
+                                   --------  --------  -----------------------------
+                                   treat            5  0 1preg 1virgin 8preg 8virgin
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                              Dependent Variable: lifespan
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    treat                    4       9593.9400       2398.4850      12.27     <.0001
+                    Error                   95      18569.9000        195.4726
+                    Corrected Total         99      28163.8400
+
+                                   R-Square: 0.3406  Root MSE: 13.9812  Mean: 53.9600
+
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     2
+
+                                                   The GLM Procedure
+                                                Class Level Information             
+
+                                   Class       Levels  Values                       
+                                   --------  --------  -----------------------------
+                                   treat            5  0 1preg 1virgin 8preg 8virgin
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                                   The Jenner System             10:13 Thursday, December 31, 2026     3
+
+                                                   The GLM Procedure
+                                             Dependent Variable: lifespan                      
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   4   9593.94000   2398.48500     12.27    <.0001
+                        Error                  95  18569.90000    195.47263                    
+                        Corrected Total        99  28163.84000                                 
+
+                                      R-Square  Coeff Var  Root MSE  lifespan Mean
+                                      --------  ---------  --------  -------------
+                                      0.340647   25.91022  13.98115       53.96000
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            treat            4  9593.940000  2398.485000     12.27    <.0001
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            treat            4  9593.940000  2398.485000     12.27    <.0001
+
+                                                                    Standard                    
+                        Parameter                      Estimate        Error   t Value  Pr > |t|
+                        -------------------------  ------------  -----------  --------  --------
+                        0 vs reste                  30.70000000  13.98115273      2.20    0.0305
+                        dispo vs non dispo         -18.30000000   6.25256158     -2.93    0.0043
+                        1 vs 8                      31.80000000   6.25256158      5.09    <.0001
+                        1 dispo vs 1 non dispo      -0.65000000   4.42122869     -0.15    0.8834
+                        1 enceinte vs 8 enceintes    6.10000000   4.42122869      1.38    0.1709
+
